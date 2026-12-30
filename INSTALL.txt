@@ -1,0 +1,7 @@
+PAYMENT APP - UPDATED PWA V6 (GCASH PRICE ONLY)
+
+Upload all files and folders in this package to the root of your GitHub Pages site, keeping the icons folder.
+
+When GCash is selected and Done is pressed, the app shows Payment Information with your supplied InstaPay QR and the live calculated Price. The verification message under the Price has been removed as requested. The Cash, Card, and Corporate options remain on the main payment screen.
+
+The QR is displayed only; the app does not verify incoming GCash payments.
